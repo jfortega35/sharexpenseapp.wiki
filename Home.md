@@ -5,7 +5,7 @@ ReceiptAppTBD will offer several features with the goal of allowing users to rec
 ## Intended Audience: Goals and Information Needs
 The ReceiptAppTBD is targeted toward individuals that are sharing expenses. Roommates, people going on group vacations, couples or anyone that wants to split the cost of multiple expenses will be able to use this app.  Because it seeks to provide functionality for a variety of people, the ReceiptAppTBD will be designed for all ages and groups. 
 
-_User goals: _The system seeks to deliver a user-friendly inventory system allowing users to easily record new receipts, and search for receipt information.  Users will also be able to split multiple shared expenses and determine the percentage of the expenses that each person is responsible.  This will allow users to efficiently determine an explicit amount of money that a person is owed.  Users will have the following goals in accomplishing these tasks:
+**User goals:** The system seeks to deliver a user-friendly inventory system allowing users to easily record new receipts, and search for receipt information.  Users will also be able to split multiple shared expenses and determine the percentage of the expenses that each person is responsible.  This will allow users to efficiently determine an explicit amount of money that a person is owed.  Users will have the following goals in accomplishing these tasks:
 
 * Create new receipt record
 * Search for receipt information via keyword, category, location, or date.
@@ -17,7 +17,7 @@ _User goals: _The system seeks to deliver a user-friendly inventory system allow
 * Delete group
 * Determine the percentage of expenses that each person is responsible. 
 
-_Information needs: _
+**Information needs: **
 
 ## Planned Content and Functionality
 The site will manage and display a variety of content.  This content includes comprehensive receipt inventory information, including spender name, location, date, time, payment type, and miscellaneous comments.  It will display the receipt information for the individual that logged the receipt record as well as any other receipt information logged by other people in a shared expenses group.  Within shared expense groups, information regarding how much money is owed to certain members will be calculated and displayed.  
@@ -34,7 +34,7 @@ Users will have the access to update and delete “Receipt Records” if they ar
 
 ## Strategy and Design (to be completed)
 
-## Standards (to be completed)
+### Standards (to be completed)
 ### Coding Standards
 ### Database Standards
 ### Visual Design Standards
