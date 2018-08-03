@@ -59,10 +59,15 @@ Phone
 
 **ReceiptRecords**
 PK RecordID
+
 FK RecordTitleID
+
 Date
+
 Expense Type
+
 FK ExpenseAmount
+
 Expense Comments
 
 **SharedExpenseGroup**
