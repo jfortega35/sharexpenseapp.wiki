@@ -49,8 +49,8 @@ Users will have the access to update and delete “Receipt Records” if they ar
 ### Controlled Vocabulary
 ### Entity Relationship Diagram (ERD) (To be completed)
 
-**Users**
-PK UserID
+**Users** </br>
+PK UserID</br>
 FK Username
 First Name
 Last Name
@@ -59,15 +59,10 @@ Phone
 
 **ReceiptRecords**
 PK RecordID
-
 FK RecordTitleID
-
 Date
-
 Expense Type
-
 FK ExpenseAmount
-
 Expense Comments
 
 **SharedExpenseGroup**
