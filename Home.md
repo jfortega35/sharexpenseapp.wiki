@@ -47,4 +47,26 @@ Users will have the access to update and delete “Receipt Records” if they ar
 ### Blueprint
 ### Wireframes and Design Sketches
 ### Controlled Vocabulary
-### Entity Relationship Diagram (ERD)
+### Entity Relationship Diagram (ERD) (To be completed)
+
+**Users**
+PK UserID
+FK Username
+First Name
+Last Name
+Email
+Phone
+
+**ReceiptRecords**
+PK RecordID
+FK RecordTitleID
+Date
+Expense Type
+FK ExpenseAmount
+Expense Comments
+
+**SharedExpenseGroup**
+PK GroupID
+GroupName
+FK TotalExpense
+
